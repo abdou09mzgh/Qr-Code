@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>QR Code Generator</title>
+        <meta name="Description"
+                content="Genreate your code QR Free"/>
+        <meta name="keyword"
+                content="Code Qr, QR, Qr code, Qr generate"/>
+        <meta name="viewport"
+                content="width= device-width , initial-scale=1.0">      
+            <link rel="stylesheet" href="qr-code.css">
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    </head>
+    <body>
+        <div class="header">
+            <h1>QR Code Generator</h1>
+        </div>
+        <div class="card">  
+            <div class="card-items">
+                <label for="data">Enter Link:</label>
+                <input type="text" id="data" name="data" required>
+                <button type="submit">Generate QR Code</button>
+            </div>
+            <button id="download">Download as PDF</button>
+
+        </div>    
+            
+        <script src="Qr-code.js"></script>
+    </body>
+</html>
